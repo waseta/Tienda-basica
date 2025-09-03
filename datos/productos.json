@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "nombre": "Laptop",
+    "precio": 1200,
+    "categoria": "Tecnología",
+    "stock": 10
+  },
+  {
+    "id": 2,
+    "nombre": "Mouse",
+    "precio": 25,
+    "categoria": "Tecnología",
+    "stock": 50
+  }
+]
